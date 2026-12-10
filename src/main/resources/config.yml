@@ -1,0 +1,22 @@
+# Seconds after being hit by another PLAYER during which /rtp is blocked
+combat-seconds: 30
+
+# Seconds you must wait between successful /rtp uses (600 = 10 minutes)
+cooldown-seconds: 600
+
+# Max distance from the world border center to teleport to.
+# The world border is always respected too (the smaller limit wins).
+max-radius: 10000
+min-radius: 100
+
+# How many random spots to try before giving up
+max-attempts: 40
+
+messages:
+  combat: "&cYou are in combat!"
+  searching: "&7Finding a safe spot..."
+  success: "&aTeleported to &f%x%, %y%, %z%&a!"
+  failed: "&cCouldn't find a safe spot. Try again."
+  wrong-world: "&c/rtp only works in the overworld."
+  cooldown: "&cYou must wait &f%time%&c before using /rtp again."
+  busy: "&cYou're already being teleported."

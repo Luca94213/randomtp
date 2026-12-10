@@ -1,0 +1,16 @@
+name: RandomTP
+version: '${project.version}'
+main: dev.randomtp.RandomTP
+api-version: '26.3'
+description: Safe random teleport with combat check
+commands:
+  rtp:
+    description: Randomly teleport somewhere safe in the overworld
+    usage: /rtp
+permissions:
+  randomtp.use:
+    description: Allows /rtp
+    default: true
+  randomtp.bypass:
+    description: Skips the /rtp cooldown
+    default: op
